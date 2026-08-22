@@ -164,7 +164,7 @@ This allows me to work on systems where physical machines, intelligent software 
 ## 🤝 Let's Connect
 
 * 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/sumankumar001/)
-* 🌐 Portfolio: Coming soon
+* 🌐 hashnode: [connect for articles](https://hashnode.com/@suman01-ask)
 * 📺 YouTube: [My Channel](https://www.youtube.com/@thextheory10)
 
 ---
