@@ -169,9 +169,6 @@ This allows me to work on systems where physical machines, intelligent software 
 
 ---
 
-### ⚡ Engineering Philosophy
-
-> Build it. Test it. Understand it. Improve it.
 
 
 
