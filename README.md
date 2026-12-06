@@ -10,7 +10,7 @@ Experienced in developing vision inspection solutions, working with KUKA robots,
 
 ## 🛠️ Technical Skills
 
-**Programming:** Python, C, C++, JavaScript
+**Programming:** Python, C#, C, C++, JavaScript
 
 **Computer Vision & AI:** OpenCV, YOLO, PyTorch, ONNX, Scikit-learn
 
